@@ -1,6 +1,6 @@
 Blockchain Simulator Project Overview
 
-This project is a hands on way to see how blockchains actually work under the hood. It lets you play around with different networks like Bitcoin or Ethereum and see how blocks get created and linked together. I built it using a Python backend to handle the heavy math and a React frontend to show everything in a nice dashboard.
+This project is a hands on way to see how blockchains actually work under the hood. It lets you play around with different networks like Bitcoin or Ethereum and see how blocks get created and linked together. I built it using a Python backend to handle the heavy math and a React frontend to show everything in a nice dashboard. It runs on local host so set up in your own enviroments.
 
 How the System is Built
 
