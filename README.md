@@ -1,2 +1,2 @@
-# BlockChain-Model-WEB-Demo
+# BlockChain-Model
 Web based blockchain model
